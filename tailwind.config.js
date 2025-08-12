@@ -2,14 +2,20 @@
 module.exports = {
 	// NOTE: Update this to include the paths to all files that contain Nativewind classes.
 	content: [
-		"./App.tsx",
-		"./app/*.{js,jsx,ts,tsx}",
 		"./app/**/*.{js,jsx,ts,tsx}",
 		"./components/**/*.{js,jsx,ts,tsx}",
+		"./*.{js,jsx,ts,tsx}",
 	],
 	presets: [require("nativewind/preset")],
 	theme: {
-		extend: {},
+		extend: {
+			colors: {
+				primary: {
+					DEFAULT: "#0f62fe",
+					dark: "#002366",
+				},
+			},
+		},
 	},
 	plugins: [],
 };

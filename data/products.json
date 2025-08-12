@@ -1,0 +1,256 @@
+{
+    "products": [
+        {
+            "id": "prod_001",
+            "name": "Paracetamol 650mg",
+            "description": "Paracetamol is used to treat pain and fever. It works by blocking the release of certain chemical messengers in the brain that are responsible for pain and fever.",
+            "shortDescription": "Effective pain relief and fever reducer",
+            "brand": "Crocin",
+            "category": "Pain Relief",
+            "subCategory": "Tablets",
+            "price": 399.0,
+            "discountedPrice": 299.0,
+            "discountPercentage": 25,
+            "images": [
+                "https://placehold.co/600x400/4ade80/white?text=Paracetamol+650mg",
+                "https://placehold.co/600x400/4ade80/white?text=Paracetamol+Pack",
+                "https://placehold.co/600x400/4ade80/white?text=Paracetamol+Detail"
+            ],
+            "thumbnail": "https://placehold.co/300x200/4ade80/white?text=Paracetamol",
+            "inStock": true,
+            "stockQuantity": 100,
+            "rating": 4.2,
+            "reviewCount": 1234,
+            "specifications": {
+                "Pack Size": "10 tablets",
+                "Salt": "Paracetamol 650mg",
+                "Manufacturer": "Glenmark Pharmaceuticals",
+                "Storage": "Store in a cool dry place"
+            },
+            "tags": ["fever", "pain", "headache", "generic"],
+            "createdAt": "2023-01-15T10:00:00Z",
+            "updatedAt": "2023-08-10T14:30:00Z"
+        },
+        {
+            "id": "prod_002",
+            "name": "Vitamin C 500mg",
+            "description": "Vitamin C is essential for the growth and repair of tissues in all parts of your body. It helps form collagen, absorb iron, boost immune system, and maintain cartilage, bones, and teeth.",
+            "shortDescription": "Boosts immunity and promotes healthy skin",
+            "brand": "HealthVit",
+            "category": "Vitamins & Supplements",
+            "subCategory": "Tablets",
+            "price": 599.0,
+            "discountedPrice": 449.0,
+            "discountPercentage": 25,
+            "images": [
+                "https://placehold.co/600x400/60a5fa/white?text=Vitamin+C+500mg",
+                "https://placehold.co/600x400/60a5fa/white?text=Vitamin+C+Pack",
+                "https://placehold.co/600x400/60a5fa/white?text=Vitamin+C+Detail"
+            ],
+            "thumbnail": "https://placehold.co/300x200/60a5fa/white?text=Vitamin+C",
+            "inStock": true,
+            "stockQuantity": 50,
+            "rating": 4.5,
+            "reviewCount": 876,
+            "specifications": {
+                "Pack Size": "20 tablets",
+                "Salt": "Vitamin C 500mg",
+                "Manufacturer": "HealthVit Pharmaceuticals",
+                "Storage": "Store in a cool dry place away from direct sunlight"
+            },
+            "tags": ["vitamin", "immunity", "antioxidant", "supplement"],
+            "createdAt": "2023-02-20T09:15:00Z",
+            "updatedAt": "2023-08-05T11:20:00Z"
+        },
+        {
+            "id": "prod_003",
+            "name": "Dettol Antiseptic Liquid",
+            "description": "Dettol Antiseptic Liquid provides effective protection against germs. It can be used for first aid to prevent infection from minor cuts, scratches and burns.",
+            "shortDescription": "Effective antiseptic for minor cuts and wounds",
+            "brand": "Dettol",
+            "category": "First Aid",
+            "subCategory": "Liquid",
+            "price": 89.0,
+            "discountedPrice": 75.0,
+            "discountPercentage": 15,
+            "images": [
+                "https://placehold.co/600x400/f87171/white?text=Dettol+Antiseptic",
+                "https://placehold.co/600x400/f87171/white?text=Dettol+Bottle",
+                "https://placehold.co/600x400/f87171/white?text=Dettol+Usage"
+            ],
+            "thumbnail": "https://placehold.co/300x200/f87171/white?text=Dettol",
+            "inStock": true,
+            "stockQuantity": 200,
+            "rating": 4.0,
+            "reviewCount": 543,
+            "specifications": {
+                "Pack Size": "550ml",
+                "Manufacturer": "Reckitt Benckiser",
+                "Storage": "Store in a cool dry place away from direct sunlight"
+            },
+            "tags": ["antiseptic", "first aid", "disinfectant", "wound care"],
+            "createdAt": "2023-03-10T14:30:00Z",
+            "updatedAt": "2023-08-01T16:45:00Z"
+        },
+        {
+            "id": "prod_004",
+            "name": "Himalaya Face Wash",
+            "description": "Himalaya Purifying Neem Face Wash is a gentle daily face wash that helps fight acne and impurities. It contains neem and turmeric that help purify and protect the skin.",
+            "shortDescription": "Natural face wash for clear and healthy skin",
+            "brand": "Himalaya",
+            "category": "Skin Care",
+            "subCategory": "Face Wash",
+            "price": 120.0,
+            "discountedPrice": 99.0,
+            "discountPercentage": 17,
+            "images": [
+                "https://placehold.co/600x400/34d399/white?text=Himalaya+Face+Wash",
+                "https://placehold.co/600x400/34d399/white?text=Himalaya+Pack",
+                "https://placehold.co/600x400/34d399/white?text=Himalaya+Detail"
+            ],
+            "thumbnail": "https://placehold.co/300x200/34d399/white?text=Himalaya",
+            "inStock": true,
+            "stockQuantity": 75,
+            "rating": 4.3,
+            "reviewCount": 654,
+            "specifications": {
+                "Pack Size": "150ml",
+                "Key Ingredients": "Neem, Turmeric",
+                "Manufacturer": "Himalaya Wellness",
+                "Storage": "Store in a cool dry place"
+            },
+            "tags": ["face wash", "neem", "turmeric", "acne", "natural"],
+            "createdAt": "2023-04-05T11:20:00Z",
+            "updatedAt": "2023-07-28T13:35:00Z"
+        },
+        {
+            "id": "prod_005",
+            "name": "Accu-Chek Active Glucometer",
+            "description": "Accu-Chek Active is a reliable blood glucose monitoring system that helps in effective diabetes management. It provides accurate results in 5 seconds.",
+            "shortDescription": "Accurate and easy-to-use glucometer for diabetes management",
+            "brand": "Accu-Chek",
+            "category": "Health Devices",
+            "subCategory": "Glucometers",
+            "price": 1299.0,
+            "discountedPrice": 1199.0,
+            "discountPercentage": 8,
+            "images": [
+                "https://placehold.co/600x400/a78bfa/white?text=Accu-Chek+Glucometer",
+                "https://placehold.co/600x400/a78bfa/white?text=Accu-Chek+Kit",
+                "https://placehold.co/600x400/a78bfa/white?text=Accu-Chek+Strips"
+            ],
+            "thumbnail": "https://placehold.co/300x200/a78bfa/white?text=Accu-Chek",
+            "inStock": true,
+            "stockQuantity": 30,
+            "rating": 4.7,
+            "reviewCount": 432,
+            "specifications": {
+                "Features": "5-second results, 0.6μl blood sample",
+                "Included": "Glucometer, 10 test strips, lancing device, 10 lancets",
+                "Manufacturer": "Roche Diabetes Care",
+                "Storage": "Store at room temperature"
+            },
+            "tags": ["diabetes", "glucometer", "blood sugar", "health device"],
+            "createdAt": "2023-05-12T15:45:00Z",
+            "updatedAt": "2023-07-20T17:30:00Z"
+        },
+        {
+            "id": "prod_006",
+            "name": "Dabur Honey",
+            "description": "Dabur Honey is 100% pure and natural honey with no added sugar. It is rich in antioxidants and helps boost immunity.",
+            "shortDescription": "Pure and natural honey with multiple health benefits",
+            "brand": "Dabur",
+            "category": "Health Food",
+            "subCategory": "Honey",
+            "price": 180.0,
+            "discountedPrice": 150.0,
+            "discountPercentage": 17,
+            "images": [
+                "https://placehold.co/600x400/fbbf24/white?text=Dabur+Honey",
+                "https://placehold.co/600x400/fbbf24/white?text=Dabur+Bottle",
+                "https://placehold.co/600x400/fbbf24/white?text=Dabur+Detail"
+            ],
+            "thumbnail": "https://placehold.co/300x200/fbbf24/white?text=Dabur+Honey",
+            "inStock": true,
+            "stockQuantity": 120,
+            "rating": 4.4,
+            "reviewCount": 765,
+            "specifications": {
+                "Pack Size": "500g",
+                "Type": "Pure Honey",
+                "Manufacturer": "Dabur India Ltd",
+                "Storage": "Store in a cool dry place"
+            },
+            "tags": ["honey", "natural", "immunity", "health food"],
+            "createdAt": "2023-06-18T10:30:00Z",
+            "updatedAt": "2023-07-15T12:45:00Z"
+        },
+        {
+            "id": "prod_007",
+            "name": "Moov Pain Relief Spray",
+            "description": "Moov Instant Pain Relief Spray provides fast relief from joint pain, muscle pain, and backache. It has a unique cooling effect that helps reduce pain instantly.",
+            "shortDescription": "Instant pain relief spray for joints and muscles",
+            "brand": "Moov",
+            "category": "Pain Relief",
+            "subCategory": "Spray",
+            "price": 165.0,
+            "discountedPrice": 140.0,
+            "discountPercentage": 15,
+            "images": [
+                "https://placehold.co/600x400/f472b6/white?text=Moov+Spray",
+                "https://placehold.co/600x400/f472b6/white?text=Moov+Bottle",
+                "https://placehold.co/600x400/f472b6/white?text=Moov+Usage"
+            ],
+            "thumbnail": "https://placehold.co/300x200/f472b6/white?text=Moov",
+            "inStock": true,
+            "stockQuantity": 85,
+            "rating": 4.1,
+            "reviewCount": 543,
+            "specifications": {
+                "Pack Size": "40g",
+                "Type": "Pain Relief Spray",
+                "Manufacturer": "Hindustan Unilever",
+                "Storage": "Store in a cool dry place away from direct sunlight"
+            },
+            "tags": ["pain relief", "spray", "muscle pain", "joint pain"],
+            "createdAt": "2023-07-22T09:15:00Z",
+            "updatedAt": "2023-07-10T11:30:00Z"
+        },
+        {
+            "id": "prod_008",
+            "name": "Tata 1mg Multivitamin",
+            "description": "Tata 1mg Multivitamin is a comprehensive daily supplement that provides essential vitamins and minerals to support overall health and well-being.",
+            "shortDescription": "Complete daily nutrition with 27 vital nutrients",
+            "brand": "Tata 1mg",
+            "category": "Vitamins & Supplements",
+            "subCategory": "Tablets",
+            "price": 450.0,
+            "discountedPrice": 350.0,
+            "discountPercentage": 22,
+            "images": [
+                "https://placehold.co/600x400/8b5cf6/white?text=Tata+1mg+Multivitamin",
+                "https://placehold.co/600x400/8b5cf6/white?text=Tata+1mg+Pack",
+                "https://placehold.co/600x400/8b5cf6/white?text=Tata+1mg+Detail"
+            ],
+            "thumbnail": "https://placehold.co/300x200/8b5cf6/white?text=Tata+1mg",
+            "inStock": true,
+            "stockQuantity": 95,
+            "rating": 4.6,
+            "reviewCount": 987,
+            "specifications": {
+                "Pack Size": "60 tablets",
+                "Key Nutrients": "Vitamin A, C, D3, E, B Complex, Biotin, Zinc, Selenium",
+                "Manufacturer": "Tata 1mg Healthcare Solutions",
+                "Storage": "Store in a cool dry place"
+            },
+            "tags": [
+                "multivitamin",
+                "supplement",
+                "daily nutrition",
+                "vitamins"
+            ],
+            "createdAt": "2023-08-01T14:20:00Z",
+            "updatedAt": "2023-08-08T16:35:00Z"
+        }
+    ]
+}

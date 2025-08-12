@@ -1,0 +1,124 @@
+{
+    "categories": [
+        {
+            "id": "cat_001",
+            "name": "Allergy",
+            "slug": "allergy",
+            "description": "Medications for allergy relief",
+            "image": "https://placehold.co/300x200/4ade80/white?text=Allergy",
+            "parentId": null,
+            "sortOrder": 1,
+            "isActive": true,
+            "createdAt": "2023-01-15T10:00:00Z",
+            "updatedAt": "2023-08-10T14:30:00Z"
+        },
+        {
+            "id": "cat_002",
+            "name": "Pain Relief",
+            "slug": "pain-relief",
+            "description": "Products for pain management",
+            "image": "https://placehold.co/300x200/f87171/white?text=Pain+Relief",
+            "parentId": null,
+            "sortOrder": 2,
+            "isActive": true,
+            "createdAt": "2023-01-15T10:00:00Z",
+            "updatedAt": "2023-08-10T14:30:00Z"
+        },
+        {
+            "id": "cat_003",
+            "name": "Vitamins & Supplements",
+            "slug": "vitamins-supplements",
+            "description": "Nutritional supplements and vitamins",
+            "image": "https://placehold.co/300x200/60a5fa/white?text=Vitamins",
+            "parentId": null,
+            "sortOrder": 3,
+            "isActive": true,
+            "createdAt": "2023-01-15T10:00:00Z",
+            "updatedAt": "2023-08-10T14:30:00Z"
+        },
+        {
+            "id": "cat_004",
+            "name": "Skin Care",
+            "slug": "skin-care",
+            "description": "Products for healthy and glowing skin",
+            "image": "https://placehold.co/300x200/34d399/white?text=Skin+Care",
+            "parentId": null,
+            "sortOrder": 4,
+            "isActive": true,
+            "createdAt": "2023-01-15T10:00:00Z",
+            "updatedAt": "2023-08-10T14:30:00Z"
+        },
+        {
+            "id": "cat_005",
+            "name": "Diabetes",
+            "slug": "diabetes",
+            "description": "Products for diabetes management",
+            "image": "https://placehold.co/300x200/fbbf24/white?text=Diabetes",
+            "parentId": null,
+            "sortOrder": 5,
+            "isActive": true,
+            "createdAt": "2023-01-15T10:00:00Z",
+            "updatedAt": "2023-08-10T14:30:00Z"
+        },
+        {
+            "id": "cat_006",
+            "name": "First Aid",
+            "slug": "first-aid",
+            "description": "Essential first aid products",
+            "image": "https://placehold.co/300x200/a78bfa/white?text=First+Aid",
+            "parentId": null,
+            "sortOrder": 6,
+            "isActive": true,
+            "createdAt": "2023-01-15T10:00:00Z",
+            "updatedAt": "2023-08-10T14:30:00Z"
+        },
+        {
+            "id": "cat_007",
+            "name": "Health Devices",
+            "slug": "health-devices",
+            "description": "Medical devices for health monitoring",
+            "image": "https://placehold.co/300x200/8b5cf6/white?text=Health+Devices",
+            "parentId": null,
+            "sortOrder": 7,
+            "isActive": true,
+            "createdAt": "2023-01-15T10:00:00Z",
+            "updatedAt": "2023-08-10T14:30:00Z"
+        },
+        {
+            "id": "cat_008",
+            "name": "Baby Care",
+            "slug": "baby-care",
+            "description": "Products for baby health and care",
+            "image": "https://placehold.co/300x200/f472b6/white?text=Baby+Care",
+            "parentId": null,
+            "sortOrder": 8,
+            "isActive": true,
+            "createdAt": "2023-01-15T10:00:00Z",
+            "updatedAt": "2023-08-10T14:30:00Z"
+        },
+        {
+            "id": "cat_009",
+            "name": "Health Food",
+            "slug": "health-food",
+            "description": "Nutritious food products for better health",
+            "image": "https://placehold.co/300x200/f59e0b/white?text=Health+Food",
+            "parentId": null,
+            "sortOrder": 9,
+            "isActive": true,
+            "createdAt": "2023-01-15T10:00:00Z",
+            "updatedAt": "2023-08-10T14:30:00Z"
+        },
+        {
+            "id": "cat_010",
+            "name": "Sexual Wellness",
+            "slug": "sexual-wellness",
+            "description": "Products for sexual health and wellness",
+            "image": "https://placehold.co/300x200/ec4899/white?text=Sexual+Wellness",
+            "parentId": null,
+            "sortOrder": 10,
+            "isActive": true,
+            "createdAt": "2023-01-15T10:00:00Z",
+            "updatedAt": "2023-08-10T14:30:00Z"
+        }
+    ]
+}
